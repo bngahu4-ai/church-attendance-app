@@ -1,0 +1,161 @@
+/* ===== CHURCH MEMBER RECORD SYSTEM STYLING ===== */
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f6f8fa;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Header */
+h1 {
+  text-align: center;
+  background-color: #004aad;
+  color: white;
+  padding: 20px 0;
+  margin: 0;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Form container */
+form {
+  width: 85%;
+  max-width: 700px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+form input, form select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 16px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+form button {
+  background-color: #004aad;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background-color: #003580;
+}
+
+/* Search bar */
+.search-bar {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.search-bar input {
+  width: 80%;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+  transition: 0.3s;
+}
+
+.search-bar input:focus {
+  border-color: #004aad;
+  outline: none;
+}
+
+/* Table styling */
+table {
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto 40px;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+  padding: 12px 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #004aad;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Buttons inside the table */
+table button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-right: 5px;
+}
+
+table button:first-child {
+  background-color: #00a86b;
+  color: white;
+}
+
+table button:first-child:hover {
+  background-color: #008f5c;
+}
+
+table button:last-child {
+  background-color: #b30000;
+  color: white;
+}
+
+table button:last-child:hover {
+  background-color: #800000;
+}
+
+/* Responsive */
+@media screen and (max-width: 600px) {
+  form, table {
+    width: 95%;
+  }
+
+  th, td {
+    font-size: 14px;
+  }
+}
+.attendance-btn {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.attendance-btn button {
+  background-color: #ff8c00;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.attendance-btn button:hover {
+  background-color: #e67e00;
+}

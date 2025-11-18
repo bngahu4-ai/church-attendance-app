@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Take Attendance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>🕊️ Take Attendance</h2>
+
+    <label for="filterGroup"><b>Select Group to View:</b></label>
+<select id="filterGroup">
+  <option value="All">All Groups</option>
+  <option value="Men">Men</option>
+  <option value="Women">Women</option>
+  <option value="Youth">Youth</option>
+  <option value="Junior Youth">Junior Youth</option>
+</select>
+
+    <h3>🧍 Main Church Members</h3>
+    <div id="attendanceList"></div>
+
+    <h3>👦 Sunday School Members</h3>
+    <div id="sundaySchoolList"></div>
+
+    <br>
+    <button id="saveAttendanceBtn">💾 Save Attendance</button>
+    <button onclick="window.location.href='attendance_history.html'">📊 View Attendance History</button>
+    <button onclick="window.location.href='index.html'">🏠 Back Home</button>
+  </div>
+
+  <script src="attendance.js"></script>
+</body>
+</html>
